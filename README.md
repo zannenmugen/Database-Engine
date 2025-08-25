@@ -194,18 +194,21 @@ StringBuffer command = new StringBuffer("DELETE FROM  Students WHERE gpa = 3.3")
 <details>
 <summary>Selection Example</summary>  
 	
+<img width="794" height="537" alt="246476791-f11989f1-9802-417e-b72e-d9d46a5cba30" src="https://github.com/user-attachments/assets/085cd1f6-bab2-4515-afc2-6263f006012c" />
 
 </details>  
 
 <details>
 <summary>Insertion Example</summary>  
 	
+<img width="792" height="525" alt="246477026-22f540dc-7459-4cd9-abae-2fea1e8042f9" src="https://github.com/user-attachments/assets/5602a98e-2875-46a3-abef-5f350e28b3a7" />
 
 </details>
 	
 
 <details>
 <summary>Deletion Example</summary>  	
-	
+	<img width="790" height="528" alt="246477218-8e0f36a0-60af-4b21-978b-7eebc5cc725f" src="https://github.com/user-attachments/assets/d09577a2-929d-42da-a341-45df8f342ac0" />
+
 
 </details>
